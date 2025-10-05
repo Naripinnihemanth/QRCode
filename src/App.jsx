@@ -3,6 +3,7 @@ import QRCode from "react-qr-code";
 import "./App.css";
 function App() {
   const [qrcode, setQrcode] = useState("");
+  const [title, setTitle] = useState("");
   const [value, setValue] = useState("");
 
   return (
@@ -18,6 +19,7 @@ function App() {
         <button
           onClick={() => {
             setQrcode(value);
+            setTitle(value);
             setValue("");
           }}
         >
@@ -25,7 +27,15 @@ function App() {
         </button>
       </div>
       <div className="code">
-        <QRCode id="QRCode" value={qrcode} size={300} bgColor="white"></QRCode>
+        <QRCode
+          id="QRCode"
+          value={qrcode}
+          size={300}
+          bgColor="white"
+          fgColor="red"
+          level="H"
+          title={title}
+        ></QRCode>
       </div>
     </div>
   );
