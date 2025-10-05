@@ -32,7 +32,6 @@ function App() {
           value={qrcode}
           size={300}
           bgColor="white"
-          fgColor="red"
           level="H"
           title={title}
         ></QRCode>
