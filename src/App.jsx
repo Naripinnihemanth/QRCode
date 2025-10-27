@@ -15,6 +15,7 @@ function App() {
             setValue(e.target.value);
           }}
           value={value}
+          placeholder="Enter URL"
         />
         <button
           onClick={() => {
