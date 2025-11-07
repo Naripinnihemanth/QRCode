@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import QRCode from "react-qr-code";
-import "./App.css";
-function App() {
+import "./QRcode.css";
+function QRcode() {
   const [qrcode, setQrcode] = useState("");
   const [title, setTitle] = useState("");
   const [value, setValue] = useState("");
@@ -41,4 +41,4 @@ function App() {
   );
 }
 
-export default App;
+export default QRcode;
